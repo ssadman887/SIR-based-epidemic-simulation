@@ -1,0 +1,10 @@
+{"t": 50, "type": "vaccinate", "x1": 190, "y1": 112, "x2": 219, "y2": 141, "p": 0.1331565286773417, "source_tuples": 22}
+{"t": 50, "type": "seed_infection", "x": 204, "y": 3, "radius": 7, "p": 0.7391103337395961, "source_tuples": 6}
+{"t": 50, "type": "beta_scale", "k": 0.9323688251445358, "source_tuples": 3}
+{"t": 51, "type": "vaccinate", "x1": 165, "y1": 236, "x2": 174, "y2": 245, "p": 0.27486615552673066, "source_tuples": 17}
+{"t": 51, "type": "beta_scale", "k": 1.0420183153853066, "source_tuples": 4}
+{"t": 51, "type": "seed_infection", "x": 39, "y": 1, "radius": 2, "p": 0.6206594400815941, "source_tuples": 4}
+{"t": 52, "type": "beta_scale", "k": 0.7916932942367463, "source_tuples": 4}
+{"t": 52, "type": "seed_infection", "x": 75, "y": 86, "radius": 7, "p": 0.6440227785370645, "source_tuples": 8}
+{"t": 52, "type": "vaccinate", "x1": 72, "y1": 9, "x2": 100, "y2": 37, "p": 0.2771482024423562, "source_tuples": 14}
+{"t": 53, "type": "seed_infection", "x": 79, "y": 231, "radius": 5, "p": 0.7883088186575046, "source_tuples": 5}

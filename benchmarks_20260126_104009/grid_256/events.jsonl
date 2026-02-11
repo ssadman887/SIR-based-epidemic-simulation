@@ -1,0 +1,5 @@
+{"t": 50, "type": "vaccinate", "x1": 89, "y1": 45, "x2": 105, "y2": 61, "p": 0.2457079444192302, "source_tuples": 2}
+{"t": 50, "type": "seed_infection", "x": 193, "y": 190, "radius": 2, "p": 0.6615747432323147, "source_tuples": 1}
+{"t": 51, "type": "vaccinate", "x1": 97, "y1": 214, "x2": 104, "y2": 221, "p": 0.28608224491348727, "source_tuples": 3}
+{"t": 51, "type": "seed_infection", "x": 200, "y": 192, "radius": 4, "p": 0.7126430541164483, "source_tuples": 2}
+{"t": 52, "type": "vaccinate", "x1": 157, "y1": 67, "x2": 185, "y2": 95, "p": 0.38622132609369675, "source_tuples": 3}

@@ -1,0 +1,85 @@
+{
+  "openmp": [
+    {
+      "threads": 1,
+      "time_ms": 274.0,
+      "std_ms": 10.614455552060438,
+      "speedup": 1.0,
+      "efficiency": 100.0
+    },
+    {
+      "threads": 2,
+      "time_ms": 167.0,
+      "std_ms": 31.843366656181317,
+      "speedup": 1.6407185628742516,
+      "efficiency": 82.03592814371258
+    },
+    {
+      "threads": 4,
+      "time_ms": 107.33333333333333,
+      "std_ms": 28.802006102970598,
+      "speedup": 2.5527950310559007,
+      "efficiency": 63.81987577639752
+    },
+    {
+      "threads": 8,
+      "time_ms": 487.0,
+      "std_ms": 420.0341255977503,
+      "speedup": 0.5626283367556468,
+      "efficiency": 7.032854209445586
+    }
+  ],
+  "mpi": [
+    {
+      "ranks": 1,
+      "time_ms": 273.3333333333333,
+      "std_ms": 3.39934634239519,
+      "speedup": 1.0,
+      "efficiency": 100.0
+    },
+    {
+      "ranks": 2,
+      "time_ms": 269.3333333333333,
+      "std_ms": 0.4714045207910317,
+      "speedup": 1.0148514851485149,
+      "efficiency": 50.742574257425744
+    },
+    {
+      "ranks": 4,
+      "time_ms": 37900.333333333336,
+      "std_ms": 652.0988336815892,
+      "speedup": 0.007211897872490126,
+      "efficiency": 0.18029744681225315
+    }
+  ],
+  "grid_sizes": [
+    {
+      "size": 128,
+      "threads": 1,
+      "time_ms": 55.0,
+      "time_per_step_ms": 0.275,
+      "cells_per_ms": 59578.181818181816
+    },
+    {
+      "size": 128,
+      "threads": 8,
+      "time_ms": 387.0,
+      "time_per_step_ms": 1.935,
+      "cells_per_ms": 8467.183462532299
+    },
+    {
+      "size": 256,
+      "threads": 1,
+      "time_ms": 214.0,
+      "time_per_step_ms": 1.07,
+      "cells_per_ms": 61248.59813084112
+    },
+    {
+      "size": 256,
+      "threads": 8,
+      "time_ms": 876.0,
+      "time_per_step_ms": 4.38,
+      "cells_per_ms": 14962.557077625572
+    }
+  ]
+}
